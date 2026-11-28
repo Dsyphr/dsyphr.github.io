@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dsyphr — chat across languages, on your device</title>
-  <meta name="description" content="Dsyphr is an Android chat app that translates Hindi, Bengali and English messages on your phone. Your conversations are not sent to a translation service.">
+  <meta name="description" content="Dsyphr is an Android chat app that translates 21 Indic languages and English on your phone. Your conversations are not sent to a translation service.">
   <meta property="og:title" content="Dsyphr — chat across languages">
-  <meta property="og:description" content="On-device translated chat for Hindi, Bengali and English.">
+  <meta property="og:description" content="On-device translated chat for 21 Indic languages and English.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dsyphr.github.io/">
   <meta property="og:image" content="https://dsyphr.github.io/assets/icon.png">
@@ -97,26 +97,43 @@
 
       <section class="section" id="languages">
         <div class="section-head">
-          <h2>Languages available today</h2>
+          <h2>21 Indic languages, one conversation</h2>
           <p>
-            The first release supports Hindi, Bengali and English through a shared
-            English pivot. More Indic languages are planned as the on-device models
-            are expanded.
+            Choose your language in Settings and every message is translated for
+            you on the device. English is the shared pivot, so any two supported
+            languages can talk to each other.
           </p>
         </div>
-        <div class="grid">
-          <article class="card">
-            <h3>हिन्दी · Hindi</h3>
-            <p>Chat, read and translate between Hindi and English or Bengali.</p>
-          </article>
-          <article class="card">
-            <h3>বাংলা · Bengali</h3>
-            <p>Bengali messages are transliterated and translated entirely on the phone.</p>
-          </article>
-          <article class="card">
-            <h3>English</h3>
-            <p>English is the pivot used to carry meaning between the Indic languages.</p>
-          </article>
+        <ul class="chips" aria-label="Supported languages">
+          <li>অসমীয়া <span>Assamese</span></li>
+          <li>বাংলা <span>Bengali</span></li>
+          <li>बड़ो <span>Bodo</span></li>
+          <li>डोगरी <span>Dogri</span></li>
+          <li>ગુજરાતી <span>Gujarati</span></li>
+          <li>हिन्दी <span>Hindi</span></li>
+          <li>ಕನ್ನಡ <span>Kannada</span></li>
+          <li>कॉशुर <span>Kashmiri</span></li>
+          <li>कोंकणी <span>Konkani</span></li>
+          <li>मैथिली <span>Maithili</span></li>
+          <li>മലയാളം <span>Malayalam</span></li>
+          <li>মৈতৈলোন্ <span>Manipuri</span></li>
+          <li>मराठी <span>Marathi</span></li>
+          <li>नेपाली <span>Nepali</span></li>
+          <li>ଓଡ଼ିଆ <span>Odia</span></li>
+          <li>ਪੰਜਾਬੀ <span>Punjabi</span></li>
+          <li>संस्कृतम् <span>Sanskrit</span></li>
+          <li>सिन्धी <span>Sindhi</span></li>
+          <li>தமிழ் <span>Tamil</span></li>
+          <li>తెలుగు <span>Telugu</span></li>
+          <li>اردو <span>Urdu</span></li>
+          <li>English</li>
+        </ul>
+        <div class="note">
+          <strong>One model, many scripts.</strong> IndicTrans2 runs entirely on
+          the phone. Devanagari-script languages and Urdu are processed natively;
+          the other Brahmic scripts are transliterated through the shared
+          Devanagari representation. Santali is supported by the model but is not
+          exposed in the app yet.
         </div>
       </section>
 
