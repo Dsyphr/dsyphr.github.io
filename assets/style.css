@@ -215,6 +215,12 @@ h1 .grad {
   border-color: #6d5a94;
 }
 
+.download-note {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
 .hero-art {
   display: grid;
   place-items: center;
