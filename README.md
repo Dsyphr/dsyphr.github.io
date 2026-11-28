@@ -22,7 +22,7 @@ files are served exactly as committed.
 ## Before publishing
 
 The legal pages are filled for an unregistered project operated by Animesh
-Pathak and Aarav Singh in India, with
+Pathak in India, with
 `dsyphr7@gmail.com` as the contact. Confirm the operator
 identity and contact details in [`PLACEHOLDERS.md`](PLACEHOLDERS.md) before
 merging.
