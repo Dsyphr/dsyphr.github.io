@@ -21,10 +21,14 @@ files are served exactly as committed.
 
 ## Before publishing
 
-The legal pages contain three placeholders: `[[LEGAL_ENTITY]]`,
-`[[COUNTRY]]` and `[[CONTACT_EMAIL]]`. Fill them in and check
-[`PLACEHOLDERS.md`](PLACEHOLDERS.md). The **Placeholder check** workflow fails
-while any `[[...]]` token remains in an HTML file.
+The legal pages are filled for an unregistered project operated by Animesh
+Pathak and Aarav Singh in India, with
+`dsyphr7@gmail.com` as the contact. Confirm the operator
+identity and contact details in [`PLACEHOLDERS.md`](PLACEHOLDERS.md) before
+merging.
+
+The **Placeholder check** workflow fails if a future edit leaves a `[[...]]`
+token in an HTML file.
 
 Also make sure the app build that is published actually has
 **Settings → Delete account**, because `/privacy/` and `/delete-account/` say it
