@@ -1,0 +1,21 @@
+name: Placeholder check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure legal placeholders are filled
+        run: |
+          if grep -RIn --include='*.html' '\[\[' .; then
+            echo "::error::Fill in the values listed in PLACEHOLDERS.md before publishing."
+            exit 1
+          fi
+          echo "No placeholders found."

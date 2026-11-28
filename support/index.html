@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Dsyphr</title>
+  <meta name="description" content="Get help with Dsyphr, request account deletion, report a problem or disclose a security issue.">
+  <link rel="icon" href="/assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <img src="/assets/icon.png" alt="" width="36" height="36">
+        <span>Dsyphr</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/support/" aria-current="page">Support</a>
+        <a class="nav-cta" href="https://github.com/Dsyphr/App">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="legal">
+    <p class="eyebrow">Help</p>
+    <h1>Support</h1>
+    <p class="updated">
+      Dsyphr is an early-access Android app. We read every message, but we are a
+      small team and cannot promise instant replies.
+    </p>
+
+    <div class="callout">
+      <p>
+        <strong>Contact:</strong>
+        <a href="mailto:[[CONTACT_EMAIL]]">[[CONTACT_EMAIL]]</a>. Write from the
+        email address on your Dsyphr account when you are asking about that
+        account. We normally respond within 5 working days.
+      </p>
+    </div>
+
+    <h2>Delete your account</h2>
+    <p>
+      You can delete your account and associated data at any time. The fastest way
+      is in the app:
+    </p>
+    <ol class="steps">
+      <li>Open Dsyphr and go to <strong>Settings</strong>.</li>
+      <li>Tap <strong>Delete account</strong>.</li>
+      <li>Type <code>DELETE</code> to confirm, then tap <strong>Delete account</strong>.</li>
+    </ol>
+    <p>
+      If you cannot sign in, use the
+      <a href="/delete-account/">web deletion request</a> instead. See the
+      <a href="/privacy/#12-deleting-your-account">privacy policy</a> for exactly
+      what is deleted and what may remain.
+    </p>
+
+    <h2>Access, correction and data requests</h2>
+    <p>
+      To request a copy of your data, correct your username, or ask about
+      processing, email <a href="mailto:[[CONTACT_EMAIL]]">[[CONTACT_EMAIL]]</a>
+      with the subject <strong>“Data request”</strong>. Include your Dsyphr
+      username and the email address you use to sign in. We may ask you to verify
+      control of the account. We aim to respond within 30 days.
+    </p>
+
+    <h2>Report abuse or a security issue</h2>
+    <p>
+      To report harassment, spam, impersonation or other misuse, email
+      <a href="mailto:[[CONTACT_EMAIL]]">[[CONTACT_EMAIL]]</a> with the subject
+      <strong>“Abuse report”</strong>. Include the username involved, what
+      happened, and screenshots if you have them. Do not confront the other person
+      if it is unsafe to do so.
+    </p>
+    <p>
+      If you believe you have found a security vulnerability, please email
+      <a href="mailto:[[CONTACT_EMAIL]]">[[CONTACT_EMAIL]]</a> with the subject
+      <strong>“Security”</strong> before disclosing it publicly. Include steps to
+      reproduce and the impact. Please do not access other users’ data, disrupt the
+      service, or test against accounts you do not own. We will acknowledge
+      reports and work on a fix; we do not currently run a paid bounty programme.
+    </p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Why is the translation wrong or incomplete?</summary>
+        <p>
+          Translation runs on your phone using a compact IndicTrans2 model. It can
+          struggle with slang, names, numbers, mixed-language sentences, and
+          medical or legal wording. Try shorter, complete sentences, and confirm
+          anything important with the other person. If a translation is badly
+          broken, send us the original text, the language pair, and what you
+          expected.
+        </p>
+      </details>
+
+      <details>
+        <summary>Why does the app need to download hundreds of megabytes?</summary>
+        <p>
+          The two translation directions are about 525 MB in total. They are
+          downloaded once from Hugging Face and stored in the app. After that,
+          translation works without sending message text to a server. Use Wi-Fi
+          for the first download. Uninstalling the app removes the models.
+        </p>
+      </details>
+
+      <details>
+        <summary>Does Dsyphr send my messages to Google Translate or an AI service?</summary>
+        <p>
+          No. Translation is performed locally with ONNX Runtime. Messages are
+          stored in our Supabase database so they can be delivered, and push
+          notifications pass through Google Firebase, but message text is not sent
+          to a translation API. See the <a href="/privacy/">privacy policy</a>.
+        </p>
+      </details>
+
+      <details>
+        <summary>I am not receiving notifications</summary>
+        <p>
+          Check that notifications are allowed for Dsyphr in Android settings, that
+          battery optimisation is not restricting the app, and that you are signed
+          in. Push delivery also depends on Google Firebase and may be delayed.
+          Messages still arrive in the app without notifications.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I use Dsyphr on iPhone or the web?</summary>
+        <p>
+          Not today. Dsyphr is an Android app. This website is informational and
+          cannot send messages.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I change my username?</summary>
+        <p>
+          Username editing is not available in the current build. Email
+          <a href="mailto:[[CONTACT_EMAIL]]">[[CONTACT_EMAIL]]</a> from your account
+          address with the username you want, and we will help if it is available.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I report a bug?</summary>
+        <p>
+          Email <a href="mailto:[[CONTACT_EMAIL]]">[[CONTACT_EMAIL]]</a> with the
+          subject <strong>“Bug report”</strong>, your Android version, phone model,
+          app version, what you did, what happened, and any error message. Do not
+          include other people’s private messages.
+        </p>
+      </details>
+    </div>
+
+    <h2>Operator</h2>
+    <p>
+      <strong>[[LEGAL_ENTITY]]</strong>, <strong>[[COUNTRY]]</strong> ·
+      <a href="mailto:[[CONTACT_EMAIL]]">[[CONTACT_EMAIL]]</a>
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Dsyphr</span>
+      <div class="footer-links">
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/support/">Support</a>
+        <a href="/delete-account/">Delete account</a>
+        <a href="https://github.com/Dsyphr/App">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

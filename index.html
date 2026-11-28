@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dsyphr — chat across languages, on your device</title>
+  <meta name="description" content="Dsyphr is an Android chat app that translates Hindi, Bengali and English messages on your phone. Your conversations are not sent to a translation service.">
+  <meta property="og:title" content="Dsyphr — chat across languages">
+  <meta property="og:description" content="On-device translated chat for Hindi, Bengali and English.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dsyphr.github.io/">
+  <meta property="og:image" content="https://dsyphr.github.io/assets/icon.png">
+  <link rel="icon" href="/assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <img src="/assets/icon.png" alt="" width="36" height="36">
+        <span>Dsyphr</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/support/">Support</a>
+        <a class="nav-cta" href="https://github.com/Dsyphr/App">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Android · early access</p>
+          <h1>Chat across languages.<br><span class="grad">Translate on your phone.</span></h1>
+          <p class="lede">
+            Dsyphr lets two people write in the language they know and read in the
+            language they prefer. Messages are translated by a model running on the
+            device, so your conversation is never sent to a translation service.
+          </p>
+          <div class="actions">
+            <a class="button" href="https://github.com/Dsyphr/App">View the project</a>
+            <a class="button secondary" href="/support/">Get support</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="chat-demo">
+            <div class="meta"><span class="dot"></span> Bengali ↔ Hindi · on-device</div>
+            <div class="bubble">আজ আবহাওয়া খুব ভালো।<small>Original · Bengali</small></div>
+            <div class="bubble out">आज मौसम बहुत अच्छा है।<small>Translated on this phone · Hindi</small></div>
+            <div class="bubble out">The weather is very good today.<small>English pivot · sent with the message</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="how">
+        <div class="section-head">
+          <h2>Private by design</h2>
+          <p>
+            The translation model is downloaded once and runs locally with ONNX
+            Runtime. Message text stays in your chat; only the message itself is
+            stored so it can be delivered.
+          </p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="icon" aria-hidden="true">⇄</div>
+            <h3>On-device translation</h3>
+            <p>
+              IndicTrans2 runs in the app. No message text is sent to Google
+              Translate, OpenAI or another translation API.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">◈</div>
+            <h3>Your language, your view</h3>
+            <p>
+              Each message keeps its original text plus an English pivot. Every
+              reader translates that pivot into their own language.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">◎</div>
+            <h3>No ads or tracking</h3>
+            <p>
+              No advertising SDKs, no analytics, no crash reporting and no sale of
+              personal data. Just the chat and the people in it.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="languages">
+        <div class="section-head">
+          <h2>Languages available today</h2>
+          <p>
+            The first release supports Hindi, Bengali and English through a shared
+            English pivot. More Indic languages are planned as the on-device models
+            are expanded.
+          </p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>हिन्दी · Hindi</h3>
+            <p>Chat, read and translate between Hindi and English or Bengali.</p>
+          </article>
+          <article class="card">
+            <h3>বাংলা · Bengali</h3>
+            <p>Bengali messages are transliterated and translated entirely on the phone.</p>
+          </article>
+          <article class="card">
+            <h3>English</h3>
+            <p>English is the pivot used to carry meaning between the Indic languages.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="early-access">
+        <div class="section-head">
+          <h2>Early access</h2>
+          <p>
+            Dsyphr is in active development. The Android app is built from the
+            open-source repository while store availability is prepared.
+          </p>
+        </div>
+        <div class="note">
+          <strong>About the translation models.</strong> Dsyphr uses AI4Bharat
+          IndicTrans2 (MIT licence), exported to INT8 ONNX. The models are
+          downloaded from Hugging Face on first use (about 525 MB for both
+          directions). Translation is automated and can make mistakes; do not rely
+          on it for legal, medical or safety-critical communication.
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Dsyphr</span>
+      <div class="footer-links">
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/support/">Support</a>
+        <a href="/delete-account/">Delete account</a>
+        <a href="https://github.com/Dsyphr/App">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
