@@ -351,6 +351,36 @@ h1 .grad {
   font-size: 0.82rem;
 }
 
+.shots {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.shot {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.shot figcaption {
+  padding: 0.65rem 0.8rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-align: center;
+}
+
 .note {
   margin-top: 2.5rem;
   padding: 1.1rem 1.25rem;
@@ -561,6 +591,10 @@ td {
     grid-template-columns: 1fr;
   }
 
+  .shots {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .site-nav a:not(.nav-cta) {
     display: none;
   }
@@ -581,5 +615,9 @@ td {
 
   .footer-links {
     margin: 0.8rem 0 0;
+  }
+
+  .shots {
+    gap: 0.7rem;
   }
 }
