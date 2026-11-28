@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — Dsyphr</title>
+  <meta name="description" content="How Dsyphr collects, uses, stores and deletes personal data in the Android chat app.">
+  <link rel="icon" href="/assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <img src="/assets/icon.png" alt="" width="36" height="36">
+        <span>Dsyphr</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/privacy/" aria-current="page">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/support/">Support</a>
+        <a class="nav-cta" href="https://github.com/Dsyphr/App">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="legal">
+    <p class="eyebrow">Legal</p>
+    <h1>Privacy policy</h1>
+    <p class="updated">Effective 28 November 2026 · Last updated 28 November 2026</p>
+
+    <div class="callout">
+      <p>
+        <strong>In plain language:</strong> we store your account, the contacts you
+        add, and the messages you send so the chat can work. Message translation
+        happens on your phone and is not sent to a translation service. We do not
+        show ads, use analytics, or sell your data. You can delete your account in
+        the app or on this website.
+      </p>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>
+      Dsyphr (“Dsyphr”, “we”, “us”) is an Android chat application and this
+      website. The service is operated by <strong>Animesh Pathak</strong>,
+      an individual based in <strong>India</strong>. Dsyphr is not a registered company.
+    </p>
+    <p>
+      For questions about this policy, privacy requests, or account deletion,
+      contact <a href="mailto:dsyphr7@gmail.com">dsyphr7@gmail.com</a>. For the
+      purposes of India’s Digital Personal Data Protection Act, 2023 (DPDP Act),
+      we act as the Data Fiduciary for the personal data described here.
+    </p>
+
+    <h2>2. Scope</h2>
+    <p>
+      This policy covers the Dsyphr Android app (package
+      <code>io.github.dsyphr</code>) and this website at
+      <code>dsyphr.github.io</code>. It does not cover other websites or services
+      you reach through links, including GitHub, Hugging Face, Google or Supabase.
+    </p>
+
+    <h2>3. Information we collect</h2>
+
+    <h3>3.1 Account information</h3>
+    <ul>
+      <li><strong>Email address</strong> — used to sign in, confirm your account and contact you about the service.</li>
+      <li><strong>Username</strong> — shown to people you chat with and used to find you.</li>
+      <li><strong>User ID</strong> — an internal identifier created by our authentication provider.</li>
+      <li><strong>Sign-in method</strong> — email/password or Google, if you choose it.</li>
+      <li><strong>Password</strong> — stored only as a salted hash by Supabase Auth. We never receive your plaintext password.</li>
+      <li><strong>Google account details</strong> — if you sign in with Google, Google shares your name, email address and profile picture with our authentication provider. We currently use your email address and username; we do not use the picture in the app.</li>
+    </ul>
+
+    <h3>3.2 Contacts</h3>
+    <p>
+      You can add other Dsyphr users as contacts by username. We store the link
+      between your account and theirs, plus when it was created. <strong>We do not
+      access, upload or read your phone’s address book.</strong>
+    </p>
+
+    <h3>3.3 Messages and chat data</h3>
+    <p>When you use the chat, we store:</p>
+    <ul>
+      <li>the <strong>text of each message</strong> you send;</li>
+      <li>an <strong>English pivot</strong> of that text, generated on your device, which recipients use to translate the message;</li>
+      <li>the <strong>sender</strong>, the <strong>chat</strong> it belongs to, and the <strong>time</strong> it was sent;</li>
+      <li><strong>read status</strong> (when a message was read);</li>
+      <li>the <strong>members of the chat</strong> (the two participants).</li>
+    </ul>
+    <p>
+      Messages are <strong>not end-to-end encrypted</strong>. They are encrypted in
+      transit with TLS and stored in our database with row-level access controls,
+      but they are readable by the service infrastructure in order to deliver and
+      store them. Do not use Dsyphr for content that must remain secret from the
+      service operator.
+    </p>
+
+    <h3>3.4 Push notifications</h3>
+    <p>
+      If you allow notifications, we store a <strong>Firebase Cloud Messaging
+      (FCM) registration token</strong> for your device and the platform. The
+      notification is delivered through Google and includes the sender’s username
+      and the <strong>message text</strong>, so it may appear on your lock screen.
+      You can disable notification previews in Android settings or turn off
+      notifications for Dsyphr at any time.
+    </p>
+
+    <h3>3.5 Technical and security data</h3>
+    <p>
+      Our infrastructure providers (Supabase and Google) process standard
+      technical data such as IP address, request time, browser or app version, and
+      error information in server logs for security, abuse prevention and
+      reliability. We do not use this data to build advertising profiles.
+    </p>
+
+    <h3>3.6 Model downloads</h3>
+    <p>
+      The translation models are downloaded from Hugging Face. Hugging Face
+      receives ordinary technical request data such as your IP address and user
+      agent in order to serve the files. <strong>Your messages are never included
+      in those requests.</strong>
+    </p>
+
+    <h3>3.7 Data stored on your device</h3>
+    <ul>
+      <li>your authentication session, so you stay signed in;</li>
+      <li>the downloaded translation models (about 525 MB for both directions);</li>
+      <li>a pending FCM token before it is registered to your account;</li>
+      <li>messages and translations held in memory while the app is open.</li>
+    </ul>
+    <p>
+      Android cloud backup may include app data if backup is enabled on your
+      device. You can control this in Android settings. Uninstalling the app
+      removes its local data.
+    </p>
+
+    <h2>4. What we do not collect</h2>
+    <ul>
+      <li>No advertising identifiers or advertising SDKs.</li>
+      <li>No analytics, behavioural tracking or session recording.</li>
+      <li>No crash-reporting SDK.</li>
+      <li>No precise or approximate location.</li>
+      <li>No access to your contacts, photos, microphone, camera or files.</li>
+      <li>No purchase or payment data. Dsyphr is free and has no in-app purchases.</li>
+    </ul>
+
+    <h2>5. How we use information</h2>
+    <ul>
+      <li><strong>Provide the service</strong> — create your account, let you sign in, find contacts, deliver messages and show read status.</li>
+      <li><strong>Translate messages</strong> — the English pivot is produced on the sender’s device; recipients translate it on their own device.</li>
+      <li><strong>Send notifications</strong> — deliver new-message alerts through FCM if you allow them.</li>
+      <li><strong>Keep the service safe</strong> — prevent abuse, investigate security incidents and enforce our terms.</li>
+      <li><strong>Support you</strong> — respond to questions, reports and data requests.</li>
+      <li><strong>Comply with law</strong> — meet legal obligations and valid legal requests.</li>
+    </ul>
+
+    <h2>6. Legal bases</h2>
+    <p>
+      Where the GDPR or UK GDPR applies, we rely on: <strong>performance of a
+      contract</strong> (providing the chat you asked for), <strong>legitimate
+      interests</strong> (security, abuse prevention, service reliability),
+      <strong>consent</strong> (push notifications, where required), and
+      <strong>legal obligation</strong>.
+    </p>
+    <p>
+      Where the DPDP Act applies, we process personal data on the basis of your
+      consent, which you give when you create an account and use the app, and for
+      the legitimate uses permitted by that Act. You can withdraw consent by
+      deleting your account, though that ends the service for you.
+    </p>
+
+    <h2>7. When we share information</h2>
+    <p>We do not sell personal data and we do not share it for advertising. We share it only with:</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Recipient</th><th>Purpose</th><th>Data</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Supabase</td>
+            <td>Authentication, database hosting, realtime message delivery</td>
+            <td>Account, contacts, chats, messages, device tokens</td>
+          </tr>
+          <tr>
+            <td>Google Firebase Cloud Messaging</td>
+            <td>Push notification delivery</td>
+            <td>FCM token, notification title and message text</td>
+          </tr>
+          <tr>
+            <td>Hugging Face</td>
+            <td>Translation model downloads</td>
+            <td>IP address and standard request metadata</td>
+          </tr>
+          <tr>
+            <td>GitHub Pages</td>
+            <td>Hosting this website</td>
+            <td>IP address and standard request metadata</td>
+          </tr>
+          <tr>
+            <td>Other Dsyphr users</td>
+            <td>Providing the chat</td>
+            <td>Your username, messages you send, read status</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      <strong>Usernames are discoverable.</strong> Any signed-in user can look up
+      another user by username, and usernames are not secret. Choose a username
+      that does not reveal information you want to keep private. Your email
+      address is not shown to other users.
+    </p>
+    <p>
+      We may also disclose information if required by law, to protect rights and
+      safety, to investigate fraud or abuse, or as part of a merger, acquisition
+      or sale of the service (subject to this policy).
+    </p>
+
+    <h2>8. International transfers</h2>
+    <p>
+      Supabase, Google and Hugging Face may process data in countries other than
+      yours, including the United States and the European Union. Where required,
+      we rely on appropriate safeguards such as standard contractual clauses. Data
+      protection laws in those countries may differ from your own.
+    </p>
+
+    <h2>9. Retention</h2>
+    <ul>
+      <li><strong>Account, profile, contacts and chats</strong> — until you delete your account, unless a longer period is required by law.</li>
+      <li><strong>Messages</strong> — until you delete your account or the chat is removed. Deleting your account deletes messages you sent from our database.</li>
+      <li><strong>Device tokens</strong> — until you sign out, uninstall the app, or the token becomes invalid.</li>
+      <li><strong>Server logs</strong> — for a short period set by our infrastructure providers, for security and troubleshooting.</li>
+      <li><strong>Backups</strong> — backup copies may persist for a limited period before being overwritten. We do not use backups to restore deleted accounts except for disaster recovery.</li>
+    </ul>
+
+    <h2>10. Security</h2>
+    <p>
+      We use TLS for data in transit, row-level security and access controls in the
+      database, scoped API keys, and server-side checks that prevent users from
+      reading or changing other people’s accounts and messages. Translation
+      happens on your device, which reduces the data sent to third parties.
+    </p>
+    <p>
+      No method of transmission or storage is completely secure. We cannot
+      guarantee absolute security, and you should not use Dsyphr for highly
+      sensitive information.
+    </p>
+
+    <h2>11. Your choices and rights</h2>
+    <p>Depending on where you live, you may have the right to:</p>
+    <ul>
+      <li>access a copy of your personal data;</li>
+      <li>correct inaccurate data (for example, your username);</li>
+      <li>delete your account and data;</li>
+      <li>receive your data in a portable format;</li>
+      <li>restrict or object to certain processing;</li>
+      <li>withdraw consent, including for notifications;</li>
+      <li>complain to a data protection authority.</li>
+    </ul>
+    <p>
+      To exercise these rights, email
+      <a href="mailto:dsyphr7@gmail.com">dsyphr7@gmail.com</a> from the address
+      associated with your account, or use the in-app deletion flow. We aim to
+      respond within 30 days. We may ask you to verify that you control the
+      account before acting on a request.
+    </p>
+    <p>
+      <strong>Grievance officer (India):</strong> Animesh Pathak,
+      <a href="mailto:dsyphr7@gmail.com">dsyphr7@gmail.com</a>. If you are not
+      satisfied with our response, you may complain to the Data Protection Board
+      of India.
+    </p>
+
+    <h2 id="12-deleting-your-account">12. Deleting your account</h2>
+    <p>You can delete your account at any time:</p>
+    <ul>
+      <li><strong>In the app:</strong> Settings → Delete account, then confirm.</li>
+      <li><strong>On the web:</strong> follow the instructions at <a href="/delete-account/">dsyphr.github.io/delete-account</a>.</li>
+    </ul>
+    <p>When your account is deleted, we delete:</p>
+    <ul>
+      <li>your authentication record and profile;</li>
+      <li>your contacts and chat memberships;</li>
+      <li>messages you sent from our database;</li>
+      <li>your registered device tokens.</li>
+    </ul>
+    <div class="callout">
+      <p>
+        <strong>What we cannot delete:</strong> copies of messages already
+        delivered to another person’s phone, screenshots they took, and
+        notifications already shown. Backup copies may remain for a limited period
+        before being overwritten. We may retain limited records where the law
+        requires it.
+      </p>
+    </div>
+    <p>
+      If you signed in with Google, deleting your Dsyphr account does not delete
+      your Google account. Manage that separately with Google.
+    </p>
+
+    <h2>13. Children</h2>
+    <p>
+      Dsyphr is intended for adults aged <strong>18 and over</strong>. We do not
+      knowingly collect personal data from anyone under 18. If we learn that an
+      account belongs to a child, we will delete it. If you believe a child has
+      created an account, contact
+      <a href="mailto:dsyphr7@gmail.com">dsyphr7@gmail.com</a>.
+    </p>
+
+    <h2>14. Automated translation</h2>
+    <p>
+      Translation is performed automatically by a machine-learning model on your
+      device. It is not reviewed by a human and can be inaccurate, especially for
+      slang, names, numbers, medical or legal wording, and mixed-language text.
+      We do not use translation to make decisions about you, and it does not
+      produce legal or similarly significant effects. Always confirm important
+      information with the other person.
+    </p>
+
+    <h2>15. Cookies and this website</h2>
+    <p>
+      This website does not set cookies, use analytics, or load third-party
+      scripts, fonts or trackers. It is hosted by GitHub Pages, which may process
+      standard request logs as described in GitHub’s privacy statement. The
+      website is informational; you cannot create an account or send messages
+      through it.
+    </p>
+
+    <h2>16. Changes to this policy</h2>
+    <p>
+      We may update this policy as the app changes. We will post the new version
+      here and update the date at the top. If a change materially affects how we
+      use your data, we will provide notice in the app or by email before it takes
+      effect. Continued use after the effective date means you accept the updated
+      policy.
+    </p>
+
+    <h2>17. Contact</h2>
+    <p>
+      Privacy questions, data requests and complaints:
+      <a href="mailto:dsyphr7@gmail.com">dsyphr7@gmail.com</a>.
+    </p>
+    <p>
+      Operator: <strong>Animesh Pathak</strong>, <strong>India</strong>.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Dsyphr</span>
+      <div class="footer-links">
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/support/">Support</a>
+        <a href="/delete-account/">Delete account</a>
+        <a href="https://github.com/Dsyphr/App">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
