@@ -127,12 +127,13 @@
       </details>
 
       <details>
-        <summary>Why does the app need to download hundreds of megabytes?</summary>
+        <summary>Why is the APK so large?</summary>
         <p>
-          The two translation directions are about 525 MB in total. They are
-          downloaded once from Hugging Face and stored in the app. After that,
-          translation works without sending message text to a server. Use Wi-Fi
-          for the first download. Uninstalling the app removes the models.
+          Both translation directions (about 516 MB of models) are bundled inside
+          the signed APK, so there is no model download on first use. The app
+          copies them into its private storage on first launch; keep about 1.1 GB
+          free during installation. Translation then works without sending message
+          text to a server. Uninstalling the app removes the models.
         </p>
       </details>
 
