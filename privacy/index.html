@@ -29,15 +29,16 @@
   <main id="main" class="legal">
     <p class="eyebrow">Legal</p>
     <h1>Privacy policy</h1>
-    <p class="updated">Effective 28 November 2026 · Last updated 28 November 2026</p>
+    <p class="updated">Effective 29 November 2026 · Last updated 29 November 2026</p>
 
     <div class="callout">
       <p>
-        <strong>In plain language:</strong> we store your account, the contacts you
-        add, and the messages you send so the chat can work. Message translation
-        happens on your phone and is not sent to a translation service. We do not
-        show ads, use analytics, or sell your data. You can delete your account in
-        the app or on this website.
+        <strong>In plain language:</strong> Dsyphr is a closed, 18+ beta with
+        Google sign-in. We store your Google account email, username, contacts,
+        messages, blocks and reports so the chat and safety tools can work.
+        Message translation happens on your phone and is not sent to a translation
+        service. We do not show ads, use analytics, or sell your data. You can
+        delete your account in the app or on this website.
       </p>
     </div>
 
@@ -66,13 +67,11 @@
 
     <h3>3.1 Account information</h3>
     <ul>
-      <li><strong>Email address</strong> — used to sign in and contact you about the service.</li>
+      <li><strong>Google account details</strong> — Dsyphr uses Google sign-in only. Google shares your email address, name and profile picture with Supabase Auth. We use your email address and username; we do not use the picture in the app.</li>
       <li><strong>Username</strong> — shown to people you chat with and used to find you.</li>
       <li><strong>User ID</strong> — an internal identifier created by our authentication provider.</li>
-      <li><strong>Sign-in method</strong> — email/password or Google, if you choose it.</li>
       <li><strong>Language preference</strong> — the Indic language you select for reading and writing messages, stored on your profile.</li>
-      <li><strong>Password</strong> — stored only as a salted hash by Supabase Auth. We never receive your plaintext password.</li>
-      <li><strong>Google account details</strong> — if you sign in with Google, Google shares your name, email address and profile picture with our authentication provider. We currently use your email address and username; we do not use the picture in the app.</li>
+      <li><strong>Beta and theme state</strong> — whether you completed onboarding, confirmed 18+ and accepted the terms, plus your appearance choice, stored on your device.</li>
     </ul>
 
     <h3>3.2 Contacts</h3>
@@ -89,7 +88,8 @@
       <li>an <strong>English pivot</strong> of that text, generated on your device, which recipients use to translate the message;</li>
       <li>the <strong>sender</strong>, the <strong>chat</strong> it belongs to, and the <strong>time</strong> it was sent;</li>
       <li><strong>read status</strong> (when a message was read);</li>
-      <li>the <strong>members of the chat</strong> (the two participants).</li>
+      <li>the <strong>members of the chat</strong> (the two participants);</li>
+      <li>your <strong>blocks</strong> and any <strong>abuse reports</strong> you submit, including the reason and optional details.</li>
     </ul>
     <p>
       Messages are <strong>not end-to-end encrypted</strong>. They are encrypted in
@@ -103,10 +103,11 @@
     <p>
       If you allow notifications, we store a <strong>Firebase Cloud Messaging
       (FCM) registration token</strong> for your device and the platform. The
-      notification is delivered through Google and includes the sender’s username
-      and the <strong>message text</strong>, so it may appear on your lock screen.
-      You can disable notification previews in Android settings or turn off
-      notifications for Dsyphr at any time.
+      notification is delivered as a data message through Google and is rendered
+      locally as a <strong>private</strong> notification. The lock screen shows a
+      generic “New message” version; the sender and message text appear only after
+      the device is unlocked. You can disable notification previews in Android
+      settings or turn off notifications for Dsyphr at any time.
     </p>
 
     <h3>3.5 Technical and security data</h3>
@@ -127,15 +128,16 @@
 
     <h3>3.7 Data stored on your device</h3>
     <ul>
-      <li>your authentication session, so you stay signed in;</li>
+      <li>your authentication session, encrypted with AES-GCM in Android SharedPreferences;</li>
+      <li>onboarding, age/terms acceptance and appearance preferences;</li>
       <li>the downloaded translation models (about 525 MB for both directions);</li>
       <li>a pending FCM token before it is registered to your account;</li>
       <li>messages and translations held in memory while the app is open.</li>
     </ul>
     <p>
-      Android cloud backup may include app data if backup is enabled on your
-      device. You can control this in Android settings. Uninstalling the app
-      removes its local data.
+      Dsyphr disables Android cloud backup and device-transfer extraction for its
+      app data, so the session and chat cache are not copied to another device by
+      the operating system. Uninstalling the app removes its local data.
     </p>
 
     <h2>4. What we do not collect</h2>
@@ -188,9 +190,14 @@
             <td>Account, contacts, chats, messages, device tokens</td>
           </tr>
           <tr>
+            <td>Google Identity</td>
+            <td>Google sign-in</td>
+            <td>Email address, name and profile picture</td>
+          </tr>
+          <tr>
             <td>Google Firebase Cloud Messaging</td>
             <td>Push notification delivery</td>
-            <td>FCM token, notification title and message text</td>
+            <td>FCM token and the message payload delivered to the app</td>
           </tr>
           <tr>
             <td>Hugging Face</td>
@@ -234,7 +241,8 @@
     <h2>9. Retention</h2>
     <ul>
       <li><strong>Account, profile, contacts and chats</strong> — until you delete your account, unless a longer period is required by law.</li>
-      <li><strong>Messages</strong> — until you delete your account or the chat is removed. Deleting your account deletes messages you sent from our database.</li>
+      <li><strong>Messages</strong> — until you delete your account. Deleting your account deletes messages you sent from our database for both participants in the chat.</li>
+      <li><strong>Blocks and reports</strong> — blocks end when you unblock or delete your account. Reports may be retained for moderation and safety, and are deleted when the reporting or reported account is deleted.</li>
       <li><strong>Device tokens</strong> — until you sign out, uninstall the app, or the token becomes invalid.</li>
       <li><strong>Server logs</strong> — for a short period set by our infrastructure providers, for security and troubleshooting.</li>
       <li><strong>Backups</strong> — backup copies may persist for a limited period before being overwritten. We do not use backups to restore deleted accounts except for disaster recovery.</li>
@@ -243,9 +251,11 @@
     <h2>10. Security</h2>
     <p>
       We use TLS for data in transit, row-level security and access controls in the
-      database, scoped API keys, and server-side checks that prevent users from
-      reading or changing other people’s accounts and messages. Translation
-      happens on your device, which reduces the data sent to third parties.
+      database, scoped API keys, encrypted session storage, rate limits and
+      server-side checks that prevent users from reading or changing other
+      people’s accounts and messages. Blocks are enforced in the database and
+      message delivery is rejected in either direction. Translation happens on
+      your device, which reduces the data sent to third parties.
     </p>
     <p>
       No method of transmission or storage is completely secure. We cannot
@@ -262,14 +272,16 @@
       <li>receive your data in a portable format;</li>
       <li>restrict or object to certain processing;</li>
       <li>withdraw consent, including for notifications;</li>
+      <li>nominate another person to exercise your rights in the event of death or incapacity;</li>
       <li>complain to a data protection authority.</li>
     </ul>
     <p>
       To exercise these rights, email
       <a href="mailto:dsyphr7@gmail.com">dsyphr7@gmail.com</a> from the address
       associated with your account, or use the in-app deletion flow. We aim to
-      respond within 30 days. We may ask you to verify that you control the
-      account before acting on a request.
+      acknowledge grievances within 24 hours and resolve them within 15 days, and
+      to respond to access/correction requests within 30 days. We may ask you to
+      verify that you control the account before acting on a request.
     </p>
     <p>
       <strong>Grievance officer (India):</strong> Animesh Pathak,
@@ -288,7 +300,8 @@
     <ul>
       <li>your authentication record and profile;</li>
       <li>your contacts and chat memberships;</li>
-      <li>messages you sent from our database;</li>
+      <li>messages you sent from our database; the other participant will also lose those messages from the chat;</li>
+      <li>your blocks and reports;</li>
       <li>your registered device tokens.</li>
     </ul>
     <div class="callout">
@@ -307,9 +320,10 @@
 
     <h2>13. Children</h2>
     <p>
-      Dsyphr is intended for adults aged <strong>18 and over</strong>. We do not
-      knowingly collect personal data from anyone under 18. If we learn that an
-      account belongs to a child, we will delete it. If you believe a child has
+      Dsyphr is an <strong>18+ closed beta</strong>. A first-run gate requires an
+      explicit confirmation that you are 18 or older, and we do not knowingly
+      collect personal data from anyone under 18. If we learn that an account
+      belongs to a child, we will delete it. If you believe a child has
       created an account, contact
       <a href="mailto:dsyphr7@gmail.com">dsyphr7@gmail.com</a>.
     </p>
@@ -348,7 +362,9 @@
       <a href="mailto:dsyphr7@gmail.com">dsyphr7@gmail.com</a>.
     </p>
     <p>
-      Operator: <strong>Animesh Pathak</strong>, <strong>India</strong>.
+      Grievance officer: <strong>Animesh Pathak</strong>, India,
+      <a href="mailto:dsyphr7@gmail.com">dsyphr7@gmail.com</a>. We acknowledge
+      grievances within 24 hours and aim to resolve them within 15 days.
     </p>
   </main>
 
