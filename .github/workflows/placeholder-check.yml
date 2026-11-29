@@ -2,19 +2,27 @@ name: Placeholder check
 
 on:
   push:
+    branches: [main]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: placeholder-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   check:
+    name: Placeholder check
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Ensure legal placeholders are filled
         run: |
-          if grep -RIn --include='*.html' '\[\[' .; then
+          if grep -RIn --exclude-dir=node_modules --include='*.html' '\[\[' .; then
             echo "::error::Fill in the values listed in PLACEHOLDERS.md before publishing."
             exit 1
           fi
