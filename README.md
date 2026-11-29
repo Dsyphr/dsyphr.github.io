@@ -32,20 +32,14 @@ npm run lint
 shared stylesheet, and lychee verifies internal links and fragments. Dependabot
 keeps the npm checks and GitHub Actions current.
 
-## Before publishing
+## Legal pages
 
-The legal pages are filled for an unregistered project operated by Animesh
-Pathak in India, with
-`dsyphr7@gmail.com` as the contact. Confirm the operator
-identity and contact details in [`PLACEHOLDERS.md`](PLACEHOLDERS.md) before
-merging.
-
+The pages name Animesh Pathak in India and `dsyphr7@gmail.com` as the contact.
 The **Placeholder check** workflow fails if a future edit leaves a `[[...]]`
 token in an HTML file.
 
-Also make sure the app build that is published actually has
-**Settings → Delete account**, because `/privacy/` and `/delete-account/` say it
-does.
+Keep the privacy and terms dates in sync when copy changes, and keep
+`/delete-account/` aligned with the app's **Settings → Delete account** flow.
 
 ## Local preview
 
