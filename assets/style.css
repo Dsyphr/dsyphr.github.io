@@ -625,3 +625,16 @@ td {
     gap: 0.7rem;
   }
 }
+
+.license-text {
+  overflow-x: auto;
+  margin: 1.2rem 0 2rem;
+  padding: 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
