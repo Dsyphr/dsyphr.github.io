@@ -60,7 +60,7 @@
       This policy covers the Dsyphr Android app (package
       <code>io.github.dsyphr</code>) and this website at
       <code>dsyphr.github.io</code>. It does not cover other websites or services
-      you reach through links, including GitHub, Hugging Face, Google or Supabase.
+      you reach through links, including GitHub, Google or Supabase.
     </p>
 
     <h2>3. Information we collect</h2>
@@ -118,19 +118,19 @@
       reliability. We do not use this data to build advertising profiles.
     </p>
 
-    <h3>3.6 Model downloads</h3>
+    <h3>3.6 Translation models</h3>
     <p>
-      The translation models are downloaded from Hugging Face. Hugging Face
-      receives ordinary technical request data such as your IP address and user
-      agent in order to serve the files. <strong>Your messages are never included
-      in those requests.</strong>
+      The translation models are included in the app and run on your device.
+      Dsyphr does not send message text to Hugging Face or any translation
+      service. <strong>Your messages never leave the app for translation.</strong>
     </p>
 
     <h3>3.7 Data stored on your device</h3>
     <ul>
       <li>your authentication session, encrypted with AES-GCM in Android SharedPreferences;</li>
       <li>onboarding, age/terms acceptance and appearance preferences;</li>
-      <li>the downloaded translation models (about 525 MB for both directions);</li>
+      <li>the bundled translation models copied into app storage on first run
+        (about 516 MB for both directions);</li>
       <li>a pending FCM token before it is registered to your account;</li>
       <li>messages and translations held in memory while the app is open.</li>
     </ul>
@@ -200,11 +200,6 @@
             <td>FCM token and the message payload delivered to the app</td>
           </tr>
           <tr>
-            <td>Hugging Face</td>
-            <td>Translation model downloads</td>
-            <td>IP address and standard request metadata</td>
-          </tr>
-          <tr>
             <td>GitHub Pages</td>
             <td>Hosting this website</td>
             <td>IP address and standard request metadata</td>
@@ -232,7 +227,7 @@
 
     <h2>8. International transfers</h2>
     <p>
-      Supabase, Google and Hugging Face may process data in countries other than
+      Supabase and Google may process data in countries other than
       yours, including the United States and the European Union. Where required,
       we rely on appropriate safeguards such as standard contractual clauses. Data
       protection laws in those countries may differ from your own.

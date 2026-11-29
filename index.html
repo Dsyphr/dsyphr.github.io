@@ -79,7 +79,7 @@
         <div class="section-head">
           <h2>Private by design</h2>
           <p>
-            The translation model is downloaded once and runs locally with ONNX
+            Both translation models ship inside the app and run locally with ONNX
             Runtime. Message text stays in your chat; only the message itself is
             stored so it can be delivered.
           </p>
@@ -173,7 +173,7 @@
           <article class="card">
             <div class="icon" aria-hidden="true">⇄</div>
             <h3>Translate offline</h3>
-            <p>After the model downloads, messages translate on the phone without a translation API.</p>
+            <p>Both model directions are bundled with the APK. Translation works on the phone without a translation API.</p>
           </article>
           <article class="card">
             <div class="icon" aria-hidden="true">✓</div>
@@ -272,10 +272,11 @@
         </p>
         <div class="note">
           <strong>About the translation models.</strong> Dsyphr uses AI4Bharat
-          IndicTrans2 (MIT licence), exported to INT8 ONNX. The models are
-          downloaded from Hugging Face on first use (about 525 MB for both
-          directions). Translation is automated and can make mistakes; do not rely
-          on it for legal, medical or safety-critical communication.
+          IndicTrans2 (MIT licence), exported to INT8 ONNX and bundled in the
+          signed APK for both directions (about 516 MB of models). First run copies
+          them into app storage; no model download is required. Translation is
+          automated and can make mistakes; do not rely on it for legal, medical or
+          safety-critical communication.
         </div>
       </section>
     </div>
