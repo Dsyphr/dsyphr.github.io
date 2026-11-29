@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Licences and credits — Dsyphr</title>
+  <meta name="description" content="Open-source licences and attribution for Dsyphr, including AI4Bharat IndicTrans2 and ONNX Runtime.">
+  <link rel="icon" href="/assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <img src="/assets/icon.png" alt="" width="36" height="36">
+        <span>Dsyphr</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/support/">Support</a>
+        <a class="nav-cta" href="https://github.com/Dsyphr/App">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="legal">
+    <p class="eyebrow">Legal</p>
+    <h1>Licences and credits</h1>
+    <p class="updated">Last updated 29 November 2026</p>
+
+    <div class="callout">
+      <p>
+        Dsyphr is built on open-source work. The translation models come from
+        <strong>AI4Bharat IndicTrans2</strong> (MIT) and run through
+        <strong>ONNX Runtime</strong> (MIT). The full notices below are also
+        included in the app; Android library licence files are packaged under
+        <code>META-INF/</code>.
+      </p>
+    </div>
+
+    <h2>AI4Bharat IndicTrans2</h2>
+    <p>
+      The on-device translation models are derived from IndicTrans2 by AI4Bharat
+      (<code>indictrans2-indic-en-dist-200M</code> and
+      <code>indictrans2-en-indic-dist-200M</code>), exported to INT8 ONNX by the
+      Dsyphr pipeline. IndicTrans2 is distributed under the MIT License.
+    </p>
+    <ul>
+      <li>Project: <a href="https://github.com/AI4Bharat/IndicTrans2">github.com/AI4Bharat/IndicTrans2</a></li>
+      <li>Paper: <em>IndicTrans2: Towards High-Quality and Accessible Machine Translation Models for all 22 Scheduled Indian Languages</em>, TMLR 2023</li>
+      <li>Model bundle: <a href="https://huggingface.co/animeshpthk/dsyphr-indictrans2-mobile">animeshpthk/dsyphr-indictrans2-mobile</a></li>
+    </ul>
+
+    <pre class="license-text">MIT License
+
+Copyright (c) AI4Bharat.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre>
+
+    <h2>ONNX Runtime</h2>
+    <p>
+      The app runs the exported models with ONNX Runtime, licensed under the MIT
+      License.
+    </p>
+
+    <pre class="license-text">MIT License
+
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre>
+
+    <h2>App libraries</h2>
+    <p>
+      Jetpack Compose, AndroidX, Kotlin, Kotlin Coroutines, Supabase Kotlin and
+      Firebase Cloud Messaging are used under their respective open-source
+      licences. Their licence files are included in the APK under
+      <code>META-INF/</code>.
+    </p>
+
+    <h2>Dsyphr</h2>
+    <p>
+      The Dsyphr app and translation modules are licensed under GPL-3.0-only.
+      The repository is at
+      <a href="https://github.com/Dsyphr/App">github.com/Dsyphr/App</a>.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Animesh Pathak and Aarav Singh</span>
+      <div class="footer-links">
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/support/">Support</a>
+        <a href="/delete-account/">Delete account</a>
+        <a href="/licenses/">Licences</a>
+        <a href="https://github.com/Dsyphr/App">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

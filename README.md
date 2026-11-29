@@ -13,6 +13,7 @@ analytics, no third-party assets.
 | `/terms/` | Terms of service |
 | `/support/` | Support, data requests, abuse/security reports, FAQ |
 | `/delete-account/` | Account deletion instructions and web request |
+| `/licenses/` | Open-source licences, including AI4Bharat IndicTrans2 |
 | `/assets/style.css` | Shared styles |
 | `/assets/icon.png` | App icon / favicon |
 
