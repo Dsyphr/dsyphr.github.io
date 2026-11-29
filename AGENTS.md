@@ -41,6 +41,8 @@ analytics, no third-party assets and no cookies**. Keep it that way.
    work as shipped.
 9. Do not add tracking pixels, fonts, CDNs, analytics or embeds.
 10. Do not publish real user data, conversations, email addresses or secrets.
+11. Updates are delivered in the app, Wi-Fi-only by default, and are never
+    silent. Do not imply that updates install without Android's confirmation.
 
 ## Copy and legal consistency
 

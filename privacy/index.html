@@ -125,12 +125,22 @@
       service. <strong>Your messages never leave the app for translation.</strong>
     </p>
 
-    <h3>3.7 Data stored on your device</h3>
+    <h3>3.7 App updates</h3>
+    <p>
+      Dsyphr checks a small update manifest and downloads the signed APK from
+      GitHub. GitHub receives ordinary technical request data such as your IP
+      address and user agent. Update checks and downloads are Wi-Fi-only by
+      default; you can allow mobile data in Settings. Downloaded updates are kept
+      in app-private storage until installed.
+    </p>
+
+    <h3>3.8 Data stored on your device</h3>
     <ul>
       <li>your authentication session, encrypted with AES-GCM in Android SharedPreferences;</li>
       <li>onboarding, age/terms acceptance and appearance preferences;</li>
       <li>the bundled translation models copied into app storage on first run
         (about 516 MB for both directions);</li>
+      <li>a downloaded update APK in app-private storage until you install it;</li>
       <li>a pending FCM token before it is registered to your account;</li>
       <li>messages and translations held in memory while the app is open.</li>
     </ul>
@@ -200,8 +210,8 @@
             <td>FCM token and the message payload delivered to the app</td>
           </tr>
           <tr>
-            <td>GitHub Pages</td>
-            <td>Hosting this website</td>
+            <td>GitHub</td>
+            <td>Website hosting, update manifest and APK downloads</td>
             <td>IP address and standard request metadata</td>
           </tr>
           <tr>
