@@ -19,6 +19,19 @@ analytics, no third-party assets.
 The site is served from the `main` branch root. `.nojekyll` disables Jekyll, so
 files are served exactly as committed.
 
+## Checks
+
+CI validates HTML, CSS and internal links:
+
+```bash
+npm install
+npm run lint
+```
+
+`html-validate` checks markup and accessibility rules, `stylelint` checks the
+shared stylesheet, and lychee verifies internal links and fragments. Dependabot
+keeps the npm checks and GitHub Actions current.
+
 ## Before publishing
 
 The legal pages are filled for an unregistered project operated by Animesh
