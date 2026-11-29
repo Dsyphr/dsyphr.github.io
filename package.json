@@ -11,6 +11,6 @@
   "devDependencies": {
     "html-validate": "^10.2.1",
     "stylelint": "^16.23.1",
-    "stylelint-config-standard": "^39.0.1"
+    "stylelint-config-standard": "^41.1.0"
   }
 }
