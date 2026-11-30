@@ -10,8 +10,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dsyphr.github.io/">
   <meta property="og:image" content="https://dsyphr.github.io/assets/screenshots/contact-sheet.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="1212">
+  <meta property="og:image:width" content="1240">
+  <meta property="og:image:height" content="1264">
   <meta property="og:image:alt" content="Dsyphr screens: onboarding, 18+ gate, home, translated chats, language picker, settings and add contact">
   <link rel="icon" href="/assets/icon.png" type="image/png">
   <link rel="stylesheet" href="/assets/style.css">
@@ -79,9 +79,10 @@
         <div class="section-head">
           <h2>Private by design</h2>
           <p>
-            Both translation models ship inside the app and run locally with ONNX
-            Runtime. Message text stays in your chat; only the message itself is
-            stored so it can be delivered.
+            Both IndicTrans2 directions and the IndicXlit transliteration model
+            ship inside the app and run locally with ONNX Runtime. Message text
+            stays in your chat; only the message itself is stored so it can be
+            delivered.
           </p>
         </div>
         <div class="grid">
@@ -89,8 +90,11 @@
             <div class="icon" aria-hidden="true">⇄</div>
             <h3>On-device translation</h3>
             <p>
-              IndicTrans2 runs in the app. No message text is sent to Google
-              Translate, OpenAI or another translation API.
+              IndicTrans2 runs in the app. Romanized Indic input is converted
+              with IndicXlit on the phone. No message text is sent to Google
+              Translate, OpenAI or another translation API. Translations from
+              romanized text carry a “may be less accurate” note with
+              <strong>View original</strong>.
             </p>
           </article>
           <article class="card">
@@ -98,7 +102,8 @@
             <h3>Your language, your view</h3>
             <p>
               Each message keeps its original text plus an English pivot. Every
-              reader translates that pivot into their own language.
+              reader translates that pivot into their own language, and can use
+              <strong>View original</strong> to compare it with what was typed.
             </p>
           </article>
           <article class="card">
@@ -146,11 +151,12 @@
           <li>English</li>
         </ul>
         <div class="note">
-          <strong>One model, many scripts.</strong> IndicTrans2 runs entirely on
-          the phone. Devanagari-script languages and Urdu are processed natively;
-          the other Brahmic scripts are transliterated through the shared
-          Devanagari representation. Santali is supported by the model but is not
-          exposed in the app yet.
+          <strong>One on-device pipeline, many scripts.</strong> IndicTrans2 and
+          IndicXlit run entirely on the phone. Devanagari-script languages and
+          Urdu are processed natively; the other Brahmic scripts use the shared
+          Devanagari representation. Romanized Indic words are transliterated
+          before translation. Santali is supported by the model but is not exposed
+          in the app yet.
         </div>
       </section>
 
@@ -213,8 +219,9 @@
           <h2>A quiet place to talk</h2>
           <p>
             Real screens from the Android app. Contacts write in Malayalam, Tamil,
-            Bengali, Kannada and Punjabi; the viewer reads everything in Hindi,
-            translated on the phone. The interface stays out of the way.
+            Bengali, Kannada and Punjabi, including romanized Tamil; the viewer
+            reads everything in Hindi, translated on the phone. The interface
+            stays out of the way.
           </p>
         </div>
         <div class="shots">
@@ -239,8 +246,12 @@
             <figcaption>Malayalam → Hindi</figcaption>
           </figure>
           <figure class="shot">
-            <img src="/assets/screenshots/chat-tamil.png" alt="Chat with a Tamil contact, translated into Hindi" loading="lazy" width="1080" height="2280">
+            <img src="/assets/screenshots/chat-tamil.png" alt="Chat with a Tamil contact, translated into Hindi, with View original links" loading="lazy" width="1080" height="2280">
             <figcaption>Tamil → Hindi</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="/assets/screenshots/chat-romanized.png" alt="Romanized Tamil chat translated into Hindi, with a may-be-less-accurate note and View original links" loading="lazy" width="1080" height="2280">
+            <figcaption>Romanized Tamil → Hindi</figcaption>
           </figure>
           <figure class="shot">
             <img src="/assets/screenshots/languages.png" alt="Searchable bottom sheet listing the 21 supported languages with Hindi selected" loading="lazy" width="1080" height="2280">
@@ -277,11 +288,12 @@
         </p>
         <div class="note">
           <strong>About the translation models.</strong> Dsyphr uses AI4Bharat
-          IndicTrans2 (MIT licence), exported to INT8 ONNX and bundled in the
-          signed APK for both directions (about 516 MB of models). First run copies
-          them into app storage; no model download is required. Translation is
-          automated and can make mistakes; do not rely on it for legal, medical or
-          safety-critical communication.
+          IndicTrans2 and IndicXlit (MIT licences), exported to INT8 ONNX. Both
+          IndicTrans2 directions (about 516 MB) and the ~13 MB IndicXlit model are
+          bundled in the signed APK. First run copies them into app storage; no
+          model download is required. Translation is automated and can make
+          mistakes, especially for romanized or mixed-language text; do not rely
+          on it for legal, medical or safety-critical communication.
         </div>
       </section>
     </div>
