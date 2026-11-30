@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Licences and credits — Dsyphr</title>
-  <meta name="description" content="Open-source licences and attribution for Dsyphr, including AI4Bharat IndicTrans2 and ONNX Runtime.">
+  <meta name="description" content="Open-source licences and attribution for Dsyphr, including AI4Bharat IndicTrans2, IndicXlit, wordfreq and ONNX Runtime.">
   <link rel="icon" href="/assets/icon.png" type="image/png">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
@@ -29,15 +29,17 @@
   <main id="main" class="legal">
     <p class="eyebrow">Legal</p>
     <h1>Licences and credits</h1>
-    <p class="updated">Last updated 29 November 2026</p>
+    <p class="updated">Last updated 30 November 2026</p>
 
     <div class="callout">
       <p>
         Dsyphr is built on open-source work. The translation models come from
-        <strong>AI4Bharat IndicTrans2</strong> (MIT) and run through
-        <strong>ONNX Runtime</strong> (MIT). The full notices below are also
-        included in the app; Android library licence files are packaged under
-        <code>META-INF/</code>.
+        <strong>AI4Bharat IndicTrans2</strong> (MIT), romanized input is handled
+        with <strong>AI4Bharat IndicXlit</strong> (MIT), the English word gate
+        uses <strong>wordfreq</strong> data (CC BY-SA 4.0), and the models run
+        through <strong>ONNX Runtime</strong> (MIT). The full notices below are
+        also included in the app; Android library licence files are packaged
+        under <code>META-INF/</code>.
       </p>
     </div>
 
@@ -75,6 +77,50 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre>
+
+    <h2>AI4Bharat IndicXlit</h2>
+    <p>
+      Romanized Indic input is converted to native script before translation
+      with <strong>IndicXlit v1.0</strong> by AI4Bharat, exported to INT8 ONNX
+      by <code>wasi-master/indicxlit-onnx</code>. IndicXlit is distributed under
+      the MIT License.
+    </p>
+    <ul>
+      <li>Project: <a href="https://github.com/AI4Bharat/IndicXlit">github.com/AI4Bharat/IndicXlit</a></li>
+      <li>Paper: <em>Aksharantar: Open Indic-language Transliteration datasets and models for the Next Billion Users</em>, Madhani et al., 2022</li>
+      <li>ONNX bundle: <a href="https://huggingface.co/wasi-master/indicxlit-onnx">wasi-master/indicxlit-onnx</a></li>
+    </ul>
+
+    <pre class="license-text">MIT License
+
+Copyright (c) AI4Bharat.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre>
+
+    <h2>wordfreq word lists</h2>
+    <p>
+      The English word lists used by the romanized-input gate are derived from
+      <a href="https://github.com/rspeer/wordfreq">wordfreq</a> 3.1.1 (Robyn
+      Speer). The wordfreq code is Apache-2.0; the frequency data, and the
+      derived top-word lists shipped in the app, are licensed under
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+    </p>
 
     <h2>ONNX Runtime</h2>
     <p>
