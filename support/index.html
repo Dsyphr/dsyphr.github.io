@@ -118,11 +118,14 @@
         <summary>How good is the translation?</summary>
         <p>
           On a small internal chat-style evaluation, formal sentences scored
-          <strong>41.58 BLEU / 63.14 chrF++</strong>, while code-mixed, romanized
-          and messy chat text averaged <strong>12.50 BLEU / 28.86 chrF++</strong>.
-          Formal English↔Hindi is currently the strongest pair; romanized and heavily code-mixed messages are not reliable yet. The sample
-          is synthetic and small, so treat these as directional rather than a
-          public benchmark. See the
+          <strong>46.80 BLEU / 65.77 chrF++</strong>, while code-mixed, romanized
+          and messy chat text averaged <strong>21.37 BLEU / 33.96 chrF++</strong>.
+          Emoji and URLs/emails are preserved through translation. Formal
+          English↔Hindi is currently the strongest pair; romanized and heavily
+          code-mixed messages are still not reliable. Messages that look
+          unreliable are marked <strong>“Check translation”</strong> in chat.
+          The sample is synthetic and small, so treat these as directional rather
+          than a public benchmark. See the
           <a href="https://github.com/Dsyphr/App/blob/main/docs/evaluation/README.md">full evaluation and error analysis</a>.
         </p>
       </details>
