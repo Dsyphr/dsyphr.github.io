@@ -5,7 +5,7 @@ security and release policy lives in
 [`Dsyphr/App/AGENTS.md`](https://github.com/Dsyphr/App/blob/main/AGENTS.md);
 read it before changing legal or product copy.
 
-Last updated: **29 November 2026**.
+Last updated: **30 November 2026**.
 
 ## What this repo is
 
@@ -31,12 +31,13 @@ analytics, no third-party assets and no cookies**. Keep it that way.
 3. Only accounts on the Google OAuth **Testing** list can use the app.
 4. Translation is **on-device**. Both models are bundled in the APK; do not say
    they are downloaded from Hugging Face or sent to a translation service.
-5. The APK is about 550 MB and needs roughly 1.1 GB free during first-run setup.
+5. The APK is about 560 MB and needs roughly 1.1 GB free during first-run setup.
 6. The download CTA must point at the **latest release**:
    `https://github.com/Dsyphr/App/releases/latest/download/Dsyphr.apk`, never a
    draft or old version.
-7. Keep the full AI4Bharat IndicTrans2 and ONNX Runtime MIT notices on
-   `/licenses/`. They are a legal requirement, not marketing copy.
+7. Keep the full AI4Bharat IndicTrans2, AI4Bharat IndicXlit and ONNX Runtime MIT
+   notices plus the wordfreq CC BY-SA 4.0 attribution on `/licenses/`. They are
+   a legal requirement, not marketing copy.
 8. Never promise E2EE, voice translation, Play Store availability or other future
    work as shipped.
 9. Do not add tracking pixels, fonts, CDNs, analytics or embeds.
@@ -101,6 +102,8 @@ Run `npm ci` in CI; commit `package-lock.json` when dependencies change.
 - Delete the branch after merge.
 - Publishing a release does not require a site change because the download CTA
   uses the latest-release URL; update copy only when product facts change.
+- Screenshots must use synthetic demo profiles, never a real account or
+  conversation. Update `assets/screenshots/` together with the App demo set.
 - Do not create release-specific pages or stale “what’s new” drafts.
 
 ## Documentation hygiene

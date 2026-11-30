@@ -29,7 +29,7 @@
   <main id="main" class="legal">
     <p class="eyebrow">Legal</p>
     <h1>Privacy policy</h1>
-    <p class="updated">Effective 29 November 2026 · Last updated 29 November 2026</p>
+    <p class="updated">Effective 29 November 2026 · Last updated 30 November 2026</p>
 
     <div class="callout">
       <p>
@@ -120,9 +120,12 @@
 
     <h3>3.6 Translation models</h3>
     <p>
-      The translation models are included in the app and run on your device.
-      Dsyphr does not send message text to Hugging Face or any translation
+      The translation and transliteration models are included in the app and run
+      on your device. Dsyphr does not send message text to any translation
       service. <strong>Your messages never leave the app for translation.</strong>
+      Romanized Indic input is converted to native script locally before
+      translation; because that conversion can be ambiguous, the app labels those
+      translations as potentially less accurate.
     </p>
 
     <h3>3.7 App updates</h3>
@@ -139,7 +142,8 @@
       <li>your authentication session, encrypted with AES-GCM in Android SharedPreferences;</li>
       <li>onboarding, age/terms acceptance and appearance preferences;</li>
       <li>the bundled translation models copied into app storage on first run
-        (about 516 MB for both directions);</li>
+        (about 516 MB for both IndicTrans2 directions plus about 13 MB for
+        IndicXlit);</li>
       <li>a downloaded update APK in app-private storage until you install it;</li>
       <li>a pending FCM token before it is registered to your account;</li>
       <li>messages and translations held in memory while the app is open.</li>
@@ -237,7 +241,7 @@
 
     <h2>8. International transfers</h2>
     <p>
-      Supabase and Google may process data in countries other than
+      Supabase, Google and GitHub may process data in countries other than
       yours, including the United States and the European Union. Where required,
       we rely on appropriate safeguards such as standard contractual clauses. Data
       protection laws in those countries may differ from your own.
@@ -335,11 +339,12 @@
 
     <h2>14. Automated translation</h2>
     <p>
-      Translation is performed automatically by a machine-learning model on your
-      device. It is not reviewed by a human and can be inaccurate, especially for
-      slang, names, numbers, medical or legal wording, and mixed-language text.
-      We do not use translation to make decisions about you, and it does not
-      produce legal or similarly significant effects. Always confirm important
+      Translation is performed automatically by machine-learning models on your
+      device. Romanized Indic input is first transliterated locally, which can be
+      ambiguous. Output is not reviewed by a human and can be inaccurate,
+      especially for slang, names, numbers, medical or legal wording, romanized
+      text and mixed-language text. We do not use translation to make decisions
+      about you, and it does not produce legal or similarly significant effects. Always confirm important
       information with the other person.
     </p>
 

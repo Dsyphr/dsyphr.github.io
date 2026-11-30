@@ -31,8 +31,8 @@
     <h1>Support</h1>
     <p class="updated">
       Dsyphr is a closed, invite-only Android beta. Sign-in uses Google only;
-      there is no separate Dsyphr password. We read every message, but we are a
-      small team and cannot promise instant replies.
+      there is no separate Dsyphr password. We read every support email, but we
+      are a small team and cannot promise instant replies.
     </p>
 
     <div class="callout">
@@ -125,13 +125,26 @@
           still marked only <strong>97/200</strong> outputs acceptable. Emoji and
           URLs/emails are preserved through translation. Formal English↔Hindi is
           currently the strongest pair; romanized and heavily code-mixed messages
-          are best-effort. Messages translated from romanized text show a
-          <strong>“may be less accurate”</strong> note with <strong>View
-          original</strong>. A separate <strong>“Check translation”</strong> mark
-          catches obvious failures but is deliberately conservative. The samples
+          are best-effort. Every received translation has a <strong>View
+          original</strong> action; translations from romanized text also show a
+          <strong>“may be less accurate”</strong> note. A separate
+          <strong>“Check translation”</strong> mark catches obvious failures but
+          is deliberately conservative. The samples
           are small and not native-speaker adjudicated, so treat these as
           directional rather than a public benchmark. See the
           <a href="https://github.com/Dsyphr/App/blob/main/docs/evaluation/README.md">full evaluation and error analysis</a>.
+        </p>
+      </details>
+
+      <details>
+        <summary>Why does a message say “may be less accurate”?</summary>
+        <p>
+          The sender wrote in romanized Indic text, such as Tamil or Hindi in
+          Latin letters. Dsyphr transliterates that text on the phone before
+          translating it, but the conversion can be ambiguous, so the result is
+          best-effort. Tap <strong>View original</strong> under the message to see
+          exactly what was typed. The note is a category reminder, not a verdict
+          on that particular translation.
         </p>
       </details>
 
@@ -150,10 +163,11 @@
       <details>
         <summary>Why is the APK so large?</summary>
         <p>
-          Both translation directions (about 516 MB of models) are bundled inside
-          the signed APK, so there is no model download on first use. The app
-          copies them into its private storage on first launch; keep about 1.1 GB
-          free during installation. Translation then works without sending message
+          Both translation directions (about 516 MB of models) plus the ~13 MB
+          IndicXlit model are bundled inside the signed APK, so there is no model
+          download on first use. The APK is about 560 MB; the app copies the
+          models into its private storage on first launch. Keep about 1.1 GB free
+          during installation. Translation then works without sending message
           text to a server. Uninstalling the app removes the models.
         </p>
       </details>
@@ -206,9 +220,10 @@
       <details>
         <summary>How do I change my username?</summary>
         <p>
-          Username editing is not available in the current build. Email
-          <a href="mailto:dsyphr7@gmail.com">dsyphr7@gmail.com</a> from your account
-          address with the username you want, and we will help if it is available.
+          Open <strong>Settings → Username</strong>, enter the new name and tap
+          <strong>Save</strong>. Usernames are 3–32 letters, numbers, dots,
+          underscores, plus signs or hyphens, and must be unique. Other people find
+          you by this username, so choose one you are comfortable sharing.
         </p>
       </details>
 
@@ -217,8 +232,10 @@
         <p>
           Email <a href="mailto:dsyphr7@gmail.com">dsyphr7@gmail.com</a> with the
           subject <strong>“Bug report”</strong>, your Android version, phone model,
-          app version, what you did, what happened, and any error message. Do not
-          include other people’s private messages.
+          app version, what you did, what happened, and any error message. If you
+          can, include the latency and memory values from
+          <strong>Settings → Diagnostics (beta)</strong>; they contain no message
+          text. Do not include other people’s private messages.
         </p>
       </details>
     </div>
