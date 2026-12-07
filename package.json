@@ -9,8 +9,8 @@
     "lint:css": "stylelint \"assets/**/*.css\""
   },
   "devDependencies": {
-    "html-validate": "^11.24.0",
-    "stylelint": "^18.1.0",
+    "html-validate": "^11.25.0",
+    "stylelint": "^18.2.0",
     "stylelint-config-standard": "^41.1.0"
   }
 }
